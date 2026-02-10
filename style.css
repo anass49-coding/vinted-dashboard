@@ -1,0 +1,72 @@
+body {
+  font-family: system-ui, Arial;
+  background: #f4f6f8;
+  margin: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1, h2 {
+  color: #212b36;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.card span {
+  font-size: 14px;
+  color: #637381;
+}
+
+.card strong {
+  font-size: 26px;
+}
+
+.chart {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+table {
+  width: 100%;
+  background: white;
+  border-radius: 10px;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #fafbfb;
+  color: #637381;
+  text-align: left;
+}
+
+.green {
+  color: #008060;
+  font-weight: bold;
+}
+
+.ok {
+  color: #008060;
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Vinted</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js');
+  }
+</script>
+
+</head>
+<body>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js');
+  }
+</script>
+
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Vinted</h2>
+    <nav>
+      <a class="active">📊 Dashboard</a>
+      <a>📦 Articles</a>
+      <a>💰 Bénéfices</a>
+      <a>⚙️ Paramètres</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <header class="topbar">
+      <h1>Dashboard</h1>
+      <span>Compte : <strong>ledressingvinted12</strong></span>
+    </header>
+
+    <section class="stats">
+      <div class="card">
+        <span>Chiffre d'affaires</span>
+        <strong>147,20 €</strong>
+      </div>
+      <div class="card">
+        <span>Bénéfice</span>
+        <strong class="green">55,20 €</strong>
+      </div>
+      <div class="card">
+        <span>Ventes finalisées</span>
+        <strong>1</strong>
+      </div>
+      <div class="card">
+        <span>Ventes en cours</span>
+        <strong>3</strong>
+      </div>
+    </section>
+
+    <section class="box">
+      <h3>Bénéfice par article</h3>
+      <canvas id="profitChart"></canvas>
+    </section>
+
+    <section class="box">
+      <h3>Détail des ventes</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Article</th>
+            <th>Vente</th>
+            <th>Coût</th>
+            <th>Bénéfice</th>
+            <th>Statut</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bas Division</td>
+            <td>34,20 €</td>
+            <td>16,00 €</td>
+            <td class="green">+18,20 €</td>
+            <td class="badge success">Finalisée</td>
+          </tr>
+          <tr>
+            <td>Pull Nike Trail</td>
+            <td>40,00 €</td>
+            <td>25,00 €</td>
+            <td>+15,00 €</td>
+            <td class="badge pending">En cours</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<div class="box">
+  <h3>Importer les ventes (Excel)</h3>
+  <input type="file" id="excelInput" accept=".xlsx,.xls">
+</div>
